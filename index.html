@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VALE GROUP · VALE Design Studio — Architecture, Landscape & Development | Kerala</title>
+  <meta
+    name="description"
+    content="VALE GROUP and VALE Design Studio craft timeless tropical architecture, Kerala heritage residences, bespoke interiors, landscapes, construction, and end-to-end developments."
+  />
+  <meta name="theme-color" content="#11110f" />
+
+  <!-- Luxury Primary Display (Cormorant Garamond) + Crisp Readable Secondary (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Shared SVG Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <defs>
+      <!-- Authentic VALE Architectural Line Mark (from client posters) -->
+      <symbol id="vale-mark" viewBox="0 0 120 96">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+          <!-- Baseline ground line -->
+          <line x1="12" y1="84" x2="108" y2="84" stroke="currentColor" />
+          <!-- Left tall vertical datum -->
+          <line x1="25" y1="84" x2="25" y2="12" stroke="currentColor" />
+          <!-- Main gabled house silhouette -->
+          <polyline points="35,84 35,34 65,18 65,84" stroke="currentColor" />
+          <!-- Brass door frame (signature poster accent) -->
+          <polyline points="43,84 43,54 57,54 57,84" stroke="#c8a86b" />
+          <!-- Lower adjacent block -->
+          <polyline points="65,48 82,48 82,84" stroke="currentColor" />
+          <!-- Olive-moss tree (signature poster accent) -->
+          <line x1="96" y1="84" x2="96" y2="66" stroke="currentColor" />
+          <circle cx="96" cy="57" r="9" stroke="#8ea64d" />
+        </g>
+      </symbol>
+
+      <!-- Navigation / UI Icons -->
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8" />
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h11" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5 9.5 17 19 7" />
+      </symbol>
+
+      <!-- Social Platform Icons -->
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2z" />
+        <circle cx="4" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.7" />
+      </symbol>
+      <symbol id="icon-youtube" viewBox="0 0 24 24">
+        <rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path fill="currentColor" d="M10 9.5 15.5 12 10 14.5v-5Z" />
+      </symbol>
+      <symbol id="icon-pinterest" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M11 19l1.4-6M9.6 13.8a3.2 3.2 0 1 1 5.3-1.8c0 2.5-1.5 3.6-2.7 3.6-.8 0-1.3-.5-1.1-1.3" />
+      </symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M9.4 8.8c.2-.3.5-.3.8-.1l1.1.9c.2.2.2.5.1.7l-.5.7c.6 1 1.4 1.8 2.4 2.3l.7-.5c.2-.2.5-.2.7 0l1 1c.2.3.2.6 0 .8-.5.6-1.4.8-2.2.4-2-.9-3.9-2.8-4.7-4.8-.3-.7-.1-1.2.6-1.4Z" />
+      </symbol>
+
+      <!-- Architectural Discipline Icons (echoing poster iconography) -->
+      <symbol id="icon-arch" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5 9.5V20h14V9.5M9.5 20v-6h5v6" />
+      </symbol>
+      <symbol id="icon-leaf" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M19 4C11 4 5 8.5 5 16c0 1.4.3 2.7.7 4M5 20c3.5-4.5 7.5-7 12-8.5M19 4c0 8-4.5 13-12 13" />
+      </symbol>
+      <symbol id="icon-sofa" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M2 13a2 2 0 0 1 4 0v3h12v-3a2 2 0 0 1 4 0v5H2v-5Zm4 5v2m12-2v2" />
+      </symbol>
+      <symbol id="icon-helmet" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 15a8 8 0 0 1 16 0v2H4v-2Zm6-7.6V5h4v2.4M2 17h20v2H2z" />
+      </symbol>
+      <symbol id="icon-building" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 20V5l7-2v17M11 9h9v11M2 20h20M7 8h1m-1 3h1m-1 3h1m7-2h1m-1 3h1" />
+      </symbol>
+      <symbol id="icon-gear" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6" />
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 2.8v2.4m0 13.6v2.4M4.8 4.8l1.7 1.7m11 11 1.7 1.7M2.8 12h2.4m13.6 0h2.4M4.8 19.2l1.7-1.7m11-11 1.7-1.7" />
+      </symbol>
+      <symbol id="icon-sprout" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 20V11m0 0C12 6.8 8.8 5 4.8 5c0 4 2.8 6.5 7.2 6Zm0 2c0-4.2 3.2-6 7.2-6 0 4-2.8 6.5-7.2 6Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ========================================================================
+       1. ARCHITECTURAL LOADING SCREEN ("VALE GROUP")
+       ======================================================================== -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite" aria-label="Loading VALE GROUP">
+    <div class="preloader-grid" aria-hidden="true"></div>
+    <div class="preloader-frame" aria-hidden="true"></div>
+
+    <div class="preloader-inner">
+      <svg class="preloader-mark" viewBox="0 0 120 96" aria-hidden="true">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+          <line class="draw-line" x1="12" y1="84" x2="108" y2="84" stroke="#f2ede3" />
+          <line class="draw-line draw-delay-1" x1="25" y1="84" x2="25" y2="12" stroke="#f2ede3" />
+          <polyline class="draw-line draw-delay-2" points="35,84 35,34 65,18 65,84" stroke="#f2ede3" />
+          <polyline class="draw-line draw-delay-3" points="43,84 43,54 57,54 57,84" stroke="#c8a86b" />
+          <polyline class="draw-line draw-delay-4" points="65,48 82,48 82,84" stroke="#f2ede3" />
+          <line class="draw-line draw-delay-4" x1="96" y1="84" x2="96" y2="66" stroke="#f2ede3" />
+          <circle class="draw-line draw-delay-5" cx="96" cy="57" r="9" stroke="#8ea64d" />
+        </g>
+      </svg>
+
+      <div class="preloader-title-clip">
+        <h2 class="preloader-title">VALE GROUP</h2>
+      </div>
+      <div class="preloader-subtitle">VALE Design Studio · Kerala</div>
+
+      <div class="preloader-progress-wrap">
+        <div class="preloader-progress-meta">
+          <span id="preloaderPhase">Concept &amp; Structure</span>
+          <strong id="preloaderPct">00%</strong>
+        </div>
+        <div class="preloader-bar">
+          <div id="preloaderBarFill" class="preloader-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <button id="preloaderSkip" class="preloader-skip" type="button">Skip Intro</button>
+  </div>
+
+  <!-- Sticky Floating Glass Header (appears after scrolling past hero top) -->
+  <div id="stickyHeader" class="site-header-sticky" aria-label="Sticky Navigation">
+    <a href="#home" class="brand-lockup" aria-label="VALE Group Home">
+      <svg class="brand-lockup-svg" aria-hidden="true"><use href="#vale-mark" /></svg>
+      <div class="brand-lockup-text">
+        <span class="brand-lockup-name">V&#923;LE</span>
+        <span class="brand-lockup-sub">Group</span>
+      </div>
+    </a>
+
+    <nav class="nav-pill" aria-label="Primary Sticky">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#services">Services</a>
+      <a href="#studies">Studies</a>
+      <a href="#plans">Plans</a>
+      <a href="#connect">Connect</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn-pill btn-light header-cta" data-open-consult>
+        <span>Consult</span>
+        <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Full-Screen Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <button id="mobileDrawerClose" class="mobile-drawer-close" type="button" aria-label="Close navigation menu">
+      <svg width="20" height="20" aria-hidden="true"><use href="#icon-close" /></svg>
+    </button>
+    <div class="eyebrow">VALE Group · Design Studio</div>
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="#home">Home</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#services">Services</a>
+      <a href="#studies">Studies</a>
+      <a href="#plans">Spatial Plan</a>
+      <a href="#connect">Social &amp; Connect</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="social-circle-group">
+      <a href="#connect" class="icon-circle-btn" data-social-link="instagram" aria-label="Instagram"><svg aria-hidden="true"><use href="#icon-instagram" /></svg></a>
+      <a href="#connect" class="icon-circle-btn" data-social-link="linkedin" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#icon-linkedin" /></svg></a>
+      <a href="#connect" class="icon-circle-btn" data-social-link="youtube" aria-label="YouTube"><svg aria-hidden="true"><use href="#icon-youtube" /></svg></a>
+      <a href="#connect" class="icon-circle-btn" data-social-link="whatsapp" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#icon-whatsapp" /></svg></a>
+    </div>
+    <button type="button" class="btn-pill btn-light" data-open-consult>
+      <span>Book Consultation</span>
+      <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+    </button>
+  </div>
+
+  <!-- ========================================================================
+       MAIN MONOGRAPH PAGE SHELL
+       ======================================================================== -->
+  <main class="page-shell">
+
+    <!-- 2. HERO SECTION (3-Plane Depth Layering: Sky -> Giant Typography -> Roofline Cutout) -->
+    <section id="home" class="hero-panel" aria-label="VALE Group Hero">
+      <!-- Architectural Background Stage -->
+      <div class="hero-stage" aria-hidden="true">
+        <img
+          src="assets/hero-villa.jpg"
+          alt=""
+          class="hero-bg-photo"
+          id="heroBgPhoto"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-sky-veil"></div>
+
+        <!-- Plane 2: Monumental wordmark BEHIND the cantilevered concrete roof -->
+        <div class="hero-wordmark-layer" id="heroWordmark">
+          <div class="hero-giant-sub">Group &nbsp;&middot;&nbsp; Design Studio</div>
+          <h1 class="hero-giant-title">VALE</h1>
+        </div>
+
+        <!-- Plane 3: Razor-sharp sky cutout so the villa roof rises IN FRONT of the letters -->
+        <img
+          src="assets/hero-villa-fg.png"
+          alt="Contemporary cantilevered tropical glass villa at twilight in Kerala designed by VALE Design Studio"
+          class="hero-fg-cutout"
+          id="heroFgCutout"
+          loading="eager"
+        />
+        <div class="hero-bottom-fade"></div>
+      </div>
+
+      <!-- Top Header inside Hero Frame -->
+      <header class="site-header">
+        <a href="#home" class="brand-lockup" aria-label="VALE Group — VALE Design Studio">
+          <svg class="brand-lockup-svg" aria-hidden="true"><use href="#vale-mark" /></svg>
+          <div class="brand-lockup-text">
+            <span class="brand-lockup-name">V&#923;LE</span>
+            <span class="brand-lockup-sub">Group · Design Studio</span>
+          </div>
+        </a>
+
+        <nav class="nav-pill" aria-label="Primary Navigation">
+          <a href="#home" class="is-active">Home</a>
+          <a href="#philosophy">Philosophy</a>
+          <a href="#services">Services</a>
+          <a href="#studies">Studies</a>
+          <a href="#plans">Plans</a>
+          <a href="#connect">Social</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="social-circle-group" aria-label="Quick social links">
+            <a href="#connect" class="icon-circle-btn" data-social-link="instagram" title="Instagram" aria-label="Instagram">
+              <svg aria-hidden="true"><use href="#icon-instagram" /></svg>
+            </a>
+            <a href="#connect" class="icon-circle-btn" data-social-link="linkedin" title="LinkedIn" aria-label="LinkedIn">
+              <svg aria-hidden="true"><use href="#icon-linkedin" /></svg>
+            </a>
+            <a href="#connect" class="icon-circle-btn" data-social-link="whatsapp" title="WhatsApp" aria-label="WhatsApp">
+              <svg aria-hidden="true"><use href="#icon-whatsapp" /></svg>
+            </a>
+          </div>
+
+          <button type="button" class="btn-pill btn-light header-cta" data-open-consult>
+            <span>Consultation</span>
+            <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </button>
+
+          <button id="mobileMenuBtn" class="mobile-menu-toggle" type="button" aria-label="Open menu">
+            <svg width="20" height="20" aria-hidden="true"><use href="#icon-menu" /></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Hero Foreground Content -->
+      <div class="hero-foreground">
+        <div class="hero-copy-left">
+          <span class="hero-studio-tag">VALE Design Studio &nbsp;·&nbsp; A VALE Group Practice</span>
+          <p class="hero-tagline">
+            Designing Spaces.
+            <em>Creating Experiences.</em>
+          </p>
+          <p class="hero-desc">
+            Architectural concepts, building construction, landscape design, interiors, and turnkey development crafted across Kerala.
+          </p>
+        </div>
+
+        <div class="hero-center-cta">
+          <a href="#studies" class="btn-pill btn-light">
+            <span>Explore Studies</span>
+            <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </a>
+          <a href="#connect" class="btn-text-link">Follow Social Channels</a>
+        </div>
+
+        <div class="hero-right-metrics" aria-label="Practice highlights">
+          <div class="hero-glass-stat">
+            <strong>05</strong>
+            <span>Integrated Disciplines</span>
+          </div>
+          <div class="hero-glass-stat">
+            <strong>360&deg;</strong>
+            <span>Design &middot; Develop &middot; Deliver</span>
+          </div>
+          <div class="hero-glass-stat accent-moss">
+            <strong>Kerala</strong>
+            <span>Tropical &amp; Heritage Craft</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Base Strip -->
+      <div class="hero-base-bar">
+        <div class="hero-base-mantra">
+          <span>Design</span>
+          <span class="dash" aria-hidden="true"></span>
+          <span>Develop</span>
+          <span class="dash" aria-hidden="true"></span>
+          <span>Deliver</span>
+        </div>
+
+        <div class="hero-quick-socials" aria-label="Follow VALE on social media">
+          <a href="#connect" data-social-link="instagram">IG</a>
+          <a href="#connect" data-social-link="linkedin">LI</a>
+          <a href="#connect" data-social-link="youtube">YT</a>
+          <a href="#connect" data-social-link="pinterest">PI</a>
+          <a href="#connect" data-social-link="facebook">FB</a>
+        </div>
+
+        <div class="hero-location">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Kerala, India</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR DESIGN PHILOSOPHY (Poster 2 verbatim + AAKRITI editorial split) -->
+    <section id="philosophy" class="monograph-panel" aria-labelledby="philosophyTitle">
+      <div class="philosophy-grid">
+        <div class="philosophy-copy reveal">
+          <span class="eyebrow">VALE Group &nbsp;&middot;&nbsp; Our Design Philosophy</span>
+          <h2 id="philosophyTitle" class="display-heading">
+            Meaningful spaces where <em>people, nature &amp; architecture</em> meet.
+          </h2>
+          <blockquote class="philosophy-quote">
+            &ldquo;We believe great design goes beyond aesthetics. It creates meaningful spaces that connect people, nature and architecture.&rdquo;
+          </blockquote>
+          <p class="lead-copy">
+            Under <strong>VALE GROUP</strong>, strategic development, structural execution, and project stewardship unite with the creative direction of <strong>VALE DESIGN STUDIO</strong> &mdash; guiding every residence, courtyard, and commercial build from first concept sketch to quiet twilight handover.
+          </p>
+
+          <div class="pillar-row">
+            <div class="pillar-chip">
+              <div class="pillar-icon moss"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></div>
+              <div>
+                <h3>Design</h3>
+                <p>Contextual concepts shaped by light, climate, and calm proportion.</p>
+              </div>
+            </div>
+            <div class="pillar-chip">
+              <div class="pillar-icon"><svg aria-hidden="true"><use href="#icon-helmet" /></svg></div>
+              <div>
+                <h3>Execution</h3>
+                <p>Disciplined on-site supervision that protects every architectural line.</p>
+              </div>
+            </div>
+            <div class="pillar-chip">
+              <div class="pillar-icon"><svg aria-hidden="true"><use href="#icon-gear" /></svg></div>
+              <div>
+                <h3>Project Management</h3>
+                <p>Coordinated timelines, budgets, and transparent milestone delivery.</p>
+              </div>
+            </div>
+            <div class="pillar-chip">
+              <div class="pillar-icon moss"><svg aria-hidden="true"><use href="#icon-sprout" /></svg></div>
+              <div>
+                <h3>Sustainable Solutions</h3>
+                <p>Passive tropical cooling, native planting, and lasting materials.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center;">
+            <button type="button" class="btn-pill btn-outline" data-open-consult>
+              <span>Discuss Your Site</span>
+              <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+            </button>
+            <a href="#services" class="btn-text-link">View Core Disciplines</a>
+          </div>
+        </div>
+
+        <div class="philosophy-visual reveal reveal-delay-2">
+          <div class="framed-photo">
+            <img
+              src="assets/philosophy-courtyard.jpg"
+              alt="Evening Kerala tropical courtyard featuring a basalt stone waterfall wall, reflecting pond, stone stepping pavers, and warm pavilion"
+              loading="lazy"
+            />
+          </div>
+          <div class="philosophy-floating-badge">
+            <span class="badge-kicker">VALE Design Studio</span>
+            <strong>Design · Build · Landscape</strong>
+            <span>Integrated architecture &amp; execution across Kerala, India.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR SERVICES (Numbered 01–05 GLASSHAVEN precision x AAKRITI framed grid) -->
+    <section id="services" class="monograph-panel" aria-labelledby="servicesTitle">
+      <div class="section-header-row reveal">
+        <div class="section-header-stack">
+          <span class="eyebrow">Our Services &nbsp;&middot;&nbsp; End-to-End Scope</span>
+          <h2 id="servicesTitle" class="display-heading">
+            Complete design solutions <em>for every space.</em>
+          </h2>
+        </div>
+        <div class="capability-tags" aria-label="Capabilities from VALE posters">
+          <span class="capability-tag">Architectural Concepts</span>
+          <span class="capability-tag">Building Construction</span>
+          <span class="capability-tag">Landscape Designs</span>
+          <span class="capability-tag">Execution</span>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <button type="button" class="service-card reveal" data-service-id="architecture">
+          <div>
+            <div class="service-card-top">
+              <span class="service-index">01</span>
+              <div class="service-icon-box"><svg aria-hidden="true"><use href="#icon-arch" /></svg></div>
+            </div>
+            <h3>Architecture</h3>
+            <p>Contemporary tropical villas, Kerala heritage pavilions, and commercial spaces sculpted around breeze, shadow, and site context.</p>
+          </div>
+          <div class="service-card-foot">
+            <span>View Scope</span>
+            <span class="service-arrow"><svg width="13" height="13" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </div>
+        </button>
+
+        <button type="button" class="service-card is-nature reveal reveal-delay-1" data-service-id="landscape">
+          <div>
+            <div class="service-card-top">
+              <span class="service-index">02</span>
+              <div class="service-icon-box"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></div>
+            </div>
+            <h3>Landscape Design</h3>
+            <p>Water courts, cascading stone walls, stepping pavers, native tropical planting, and warm twilight architectural lighting.</p>
+          </div>
+          <div class="service-card-foot">
+            <span>View Scope</span>
+            <span class="service-arrow"><svg width="13" height="13" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </div>
+        </button>
+
+        <button type="button" class="service-card reveal reveal-delay-2" data-service-id="interior">
+          <div>
+            <div class="service-card-top">
+              <span class="service-index">03</span>
+              <div class="service-icon-box"><svg aria-hidden="true"><use href="#icon-sofa" /></svg></div>
+            </div>
+            <h3>Interior Design</h3>
+            <p>Double-height quietude, fluted teak ceilings, tactile natural stone palettes, bespoke furniture, and layered evening lighting.</p>
+          </div>
+          <div class="service-card-foot">
+            <span>View Scope</span>
+            <span class="service-arrow"><svg width="13" height="13" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </div>
+        </button>
+
+        <button type="button" class="service-card reveal reveal-delay-3" data-service-id="construction">
+          <div>
+            <div class="service-card-top">
+              <span class="service-index">04</span>
+              <div class="service-icon-box"><svg aria-hidden="true"><use href="#icon-helmet" /></svg></div>
+            </div>
+            <h3>Construction</h3>
+            <p>Engineered structural builds, craft-led execution, procurement transparency, and dedicated site quality monitoring.</p>
+          </div>
+          <div class="service-card-foot">
+            <span>View Scope</span>
+            <span class="service-arrow"><svg width="13" height="13" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </div>
+        </button>
+
+        <button type="button" class="service-card is-nature reveal reveal-delay-4" data-service-id="development">
+          <div>
+            <div class="service-card-top">
+              <span class="service-index">05</span>
+              <div class="service-icon-box"><svg aria-hidden="true"><use href="#icon-building" /></svg></div>
+            </div>
+            <h3>Development</h3>
+            <p>Turnkey residential and boutique commercial developments directed under <strong>VALE GROUP</strong> with sustainable value in mind.</p>
+          </div>
+          <div class="service-card-foot">
+            <span>View Scope</span>
+            <span class="service-arrow"><svg width="13" height="13" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </div>
+        </button>
+      </div>
+
+      <div class="services-mantra-bar">
+        <div class="mantra-sequence">
+          <span>Design</span><span class="sep" aria-hidden="true"></span>
+          <span>Develop</span><span class="sep" aria-hidden="true"></span>
+          <span>Deliver</span>
+        </div>
+        <span>Architecture &nbsp;|&nbsp; Landscape &nbsp;|&nbsp; Development</span>
+      </div>
+    </section>
+
+    <!-- 5. SELECTED DESIGN STUDIES & FEATURED ARCHITECTURAL DUALISM -->
+    <section id="studies" class="monograph-panel" aria-labelledby="studiesTitle">
+      <div class="section-header-row reveal">
+        <div class="section-header-stack">
+          <span class="eyebrow">Design Direction &nbsp;&middot;&nbsp; Visual Studies</span>
+          <h2 id="studiesTitle" class="display-heading">
+            Spaces that speak <em>our design language.</em>
+          </h2>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="Filter architectural studies">
+          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="architecture">Architecture</button>
+          <button type="button" class="filter-pill" data-filter="heritage">Heritage</button>
+          <button type="button" class="filter-pill" data-filter="landscape">Landscape</button>
+          <button type="button" class="filter-pill" data-filter="interior">Interiors</button>
+          <button type="button" class="filter-pill" data-filter="development">Development</button>
+        </div>
+      </div>
+
+      <div class="studies-grid" id="studiesGrid">
+        <button type="button" class="study-card reveal" data-category="architecture" data-study-index="0">
+          <img src="assets/hero-villa.jpg" alt="Cantilevered concrete and glass villa reflected in pool at dusk" loading="lazy" />
+          <div class="study-card-overlay">
+            <span class="study-badge">Architecture</span>
+            <div class="study-meta">
+              <h3>Cantilevered Glass Villa</h3>
+              <p>Tropical Modernism · Concrete &amp; Teak</p>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="study-card reveal reveal-delay-1" data-category="heritage" data-study-index="1">
+          <img src="assets/kerala-heritage.jpg" alt="Traditional Kerala Nalukettu clay-tile residence with brass lanterns and lotus pond" loading="lazy" />
+          <div class="study-card-overlay">
+            <span class="study-badge">Heritage</span>
+            <div class="study-meta">
+              <h3>The Nalukettu Pavilion</h3>
+              <p>Kerala Vernacular · Timber &amp; Laterite</p>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="study-card reveal reveal-delay-2" data-category="landscape" data-study-index="2">
+          <img src="assets/philosophy-courtyard.jpg" alt="Basalt waterfall courtyard with stone pavers and warm bollard lighting" loading="lazy" />
+          <div class="study-card-overlay">
+            <span class="study-badge">Landscape</span>
+            <div class="study-meta">
+              <h3>Cascade Water Court</h3>
+              <p>Dusk Hardscape · Basalt &amp; Native Flora</p>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="study-card reveal reveal-delay-3" data-category="interior" data-study-index="3">
+          <img src="assets/interior-living.jpg" alt="Double-height minimalist living room with travertine stone wall and fluted wood ceiling" loading="lazy" />
+          <div class="study-card-overlay">
+            <span class="study-badge">Interiors</span>
+            <div class="study-meta">
+              <h3>Double-Height Quietude</h3>
+              <p>Interior Study · Travertine &amp; Linen</p>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="study-card reveal" data-category="development" data-study-index="4">
+          <img src="assets/development-pavilion.jpg" alt="Modern multi-story commercial pavilion with teak louvers and planted balconies at twilight" loading="lazy" />
+          <div class="study-card-overlay">
+            <span class="study-badge">Development</span>
+            <div class="study-meta">
+              <h3>The Teak Louver Pavilion</h3>
+              <p>Mixed-Use Concept · VALE Group</p>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <div class="studies-disclaimer">
+        <span>Illustrative concept visuals reflecting VALE&rsquo;s contemporary and Kerala vernacular design language.</span>
+        <span>Click any frame to inspect full study</span>
+      </div>
+
+      <!-- Featured Architectural Duality Toggle (celebrating BOTH poster styles!) -->
+      <div class="featured-split">
+        <div class="reveal">
+          <span class="eyebrow">Signature Duality</span>
+          <h3 id="featuredTitle" class="display-heading" style="font-size: clamp(2rem, 3.6vw, 3.2rem); margin: 12px 0 18px;">
+            Modern living. <em>Timeless elegance.</em>
+          </h3>
+
+          <div class="mode-switch" role="tablist" aria-label="Switch architectural typology">
+            <button type="button" class="is-active" data-featured-mode="modern" role="tab" aria-selected="true">Tropical Modern</button>
+            <button type="button" data-featured-mode="heritage" role="tab" aria-selected="false">Kerala Heritage</button>
+          </div>
+
+          <p id="featuredDesc" class="lead-copy">
+            Deep cantilevered concrete eaves protect floor-to-ceiling glass from monsoon rain while opening the home to reflecting pools, warm teak soffits, and evening garden glow.
+          </p>
+
+          <div class="featured-details-list" id="featuredDetails">
+            <div class="featured-detail-row"><span>Expression</span><span>Minimalist Cantilever &amp; Glass</span></div>
+            <div class="featured-detail-row"><span>Material Palette</span><span>Board-Formed Concrete · Teak · Dark Steel</span></div>
+            <div class="featured-detail-row"><span>Climate Strategy</span><span>Deep Overhangs &amp; Evaporative Water Court</span></div>
+            <div class="featured-detail-row"><span>Context</span><span>Contemporary Residences, Kerala</span></div>
+          </div>
+
+          <button type="button" class="btn-pill btn-outline" data-open-consult>
+            <span>Commission a Similar Vision</span>
+            <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </button>
+        </div>
+
+        <div class="featured-image-stage reveal reveal-delay-2">
+          <img
+            src="assets/hero-villa.jpg"
+            alt="Contemporary tropical modern cantilevered villa at twilight"
+            class="is-active"
+            data-featured-img="modern"
+            loading="lazy"
+          />
+          <img
+            src="assets/kerala-heritage.jpg"
+            alt="Traditional Kerala Nalukettu clay-tile roof residence with brass lanterns and lotus pond"
+            data-featured-img="heritage"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SPATIAL PLAN & PROPORTION STUDY (GLASSHAVEN Tribute) -->
+    <section id="plans" class="monograph-panel" aria-labelledby="plansTitle">
+      <div class="plan-grid">
+        <div class="reveal">
+          <span class="eyebrow">House Plan &nbsp;&middot;&nbsp; Spatial Study</span>
+          <h2 id="plansTitle" class="display-heading" style="margin-top: 12px;">
+            Planned around <em>light &amp; courtyard air.</em>
+          </h2>
+          <p class="lead-copy" style="margin-top: 14px;">
+            Every VALE residence begins with disciplined zoning &mdash; separating quiet private suites from open social pavilions across a central breathing courtyard.
+          </p>
+
+          <div class="plan-specs-table" id="planSpecsTable" aria-label="Illustrative courtyard residence area schedule">
+            <div class="plan-spec-row is-active" data-note="Open living &amp; dining spine oriented toward the central courtyard deck and garden glass.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Living &amp; Dining Pavilion</span>
+              <span class="plan-spec-val">44 m&sup2;</span>
+            </div>
+            <div class="plan-spec-row" data-note="Landscaped open-to-sky core with water strip, timber bridge, and shade tree for passive cooling.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Central Water Courtyard</span>
+              <span class="plan-spec-val">28 m&sup2;</span>
+            </div>
+            <div class="plan-spec-row" data-note="Monolithic stone island kitchen anchored beside dining for effortless everyday hosting.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Studio Kitchen</span>
+              <span class="plan-spec-val">16 m&sup2;</span>
+            </div>
+            <div class="plan-spec-row" data-note="Shaded outdoor timber lounge deck extending living life seamlessly into twilight hours.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Covered Timber Deck</span>
+              <span class="plan-spec-val">22 m&sup2;</span>
+            </div>
+            <div class="plan-spec-row" data-note="Private eastern suite with walk-in dressing corridor and calm stone bath enclosure.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Master Suite &amp; Wardrobe</span>
+              <span class="plan-spec-val">32 m&sup2;</span>
+            </div>
+            <div class="plan-spec-row" data-note="Quiet guest bedroom positioned away from social zones with direct courtyard light.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Guest Suite &amp; Bath</span>
+              <span class="plan-spec-val">20 m&sup2;</span>
+            </div>
+            <div class="plan-spec-row" data-note="Concept single-level reference layout — final footprints adapt precisely to your plot &amp; bylaws.">
+              <span class="plan-spec-name"><span class="zone-dot"></span>Illustrative Concept Total</span>
+              <span class="plan-spec-val">162 m&sup2;</span>
+            </div>
+          </div>
+
+          <div class="plan-note-bar" id="planNoteBar">
+            <span id="planNoteText">Open living &amp; dining spine oriented toward the central courtyard deck and garden glass.</span>
+          </div>
+        </div>
+
+        <div class="plan-visual-plate reveal reveal-delay-2">
+          <div class="plan-plate-caption">
+            <span>Courtyard Villa · Illustrative Plate 01</span>
+            <button type="button" class="plan-zoom-btn" id="planZoomBtn">Inspect Plate &#8599;</button>
+          </div>
+          <img
+            src="assets/floor-plan.jpg"
+            alt="Top-down 3D architectural floor plan render of a luxury single-story courtyard villa on a matte obsidian background"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <!-- 4-Step Execution Rail -->
+      <div class="process-strip">
+        <div class="process-step reveal">
+          <span class="process-step-num">01</span>
+          <h4>Site &amp; Concept</h4>
+          <p>Sun path, breeze, topography, and client lifestyle distilled into clear architectural direction.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-1">
+          <span class="process-step-num">02</span>
+          <h4>Design &amp; Detailing</h4>
+          <p>Spatial plans, 3D twilight visualizations, structural drawings, and honest material palettes.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <span class="process-step-num">03</span>
+          <h4>Build &amp; Management</h4>
+          <p>Disciplined construction execution, vendor coordination, and site-level quality stewardship.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <span class="process-step-num">04</span>
+          <h4>Landscape &amp; Handover</h4>
+          <p>Planting, water features, interior lighting, and turnkey readiness built to age gracefully.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. DEDICATED PROMINENT SOCIAL MEDIA & CONNECT HUB -->
+    <section id="connect" class="monograph-panel social-hub-panel" aria-labelledby="connectTitle">
+      <div class="section-header-row reveal">
+        <div class="section-header-stack">
+          <span class="eyebrow">Social Channels &nbsp;&middot;&nbsp; Stay Connected</span>
+          <h2 id="connectTitle" class="display-heading">
+            Follow our craft <em>across every channel.</em>
+          </h2>
+          <p class="lead-copy">
+            Watch live site progress, dusk photography, Kerala material boards, and finished handovers from <strong>VALE Group</strong> and <strong>VALE Design Studio</strong>.
+          </p>
+        </div>
+        <button type="button" class="btn-pill btn-outline" id="copyMainHandleBtn">
+          <span>Copy @valedesignstudio</span>
+          <span class="btn-circle"><svg width="13" height="13" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
+        </button>
+      </div>
+
+      <div class="social-bento">
+        <!-- Prominent Featured Instagram Card with Visual Feed Mosaic -->
+        <article class="social-featured-card reveal">
+          <div class="social-card-head">
+            <div class="social-platform-badge">
+              <div class="social-icon-lg"><svg aria-hidden="true"><use href="#icon-instagram" /></svg></div>
+              <div>
+                <h3 class="social-platform-title">Instagram</h3>
+                <span class="social-handle" data-handle="instagram">@valedesignstudio</span>
+              </div>
+            </div>
+            <button type="button" class="copy-handle-btn" data-copy="instagram">Copy Handle</button>
+          </div>
+
+          <div class="ig-mosaic" aria-label="Preview of architectural photography style">
+            <div class="ig-mosaic-tile"><img src="assets/hero-villa.jpg" alt="Modern dusk villa study" loading="lazy" /></div>
+            <div class="ig-mosaic-tile"><img src="assets/philosophy-courtyard.jpg" alt="Waterfall courtyard landscape study" loading="lazy" /></div>
+            <div class="ig-mosaic-tile"><img src="assets/kerala-heritage.jpg" alt="Kerala heritage residence study" loading="lazy" /></div>
+          </div>
+
+          <div class="social-featured-foot">
+            <p>Daily architectural reels, behind-the-scenes site visits, twilight lighting reveals, and material pairings from Kerala.</p>
+            <a href="#connect" class="btn-pill btn-light" data-social-link="instagram">
+              <span>Follow on Instagram</span>
+              <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Right 2x2 Social Platform Grid -->
+        <div class="social-grid-right">
+          <a href="#connect" class="social-tile reveal reveal-delay-1" data-social-link="linkedin">
+            <div class="social-tile-top">
+              <div class="social-icon-lg"><svg aria-hidden="true"><use href="#icon-linkedin" /></svg></div>
+              <span class="social-tile-arrow"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
+            </div>
+            <div>
+              <h3>LinkedIn</h3>
+              <span class="tile-handle" data-handle="linkedin">VALE Group</span>
+              <p>Corporate developments, engineering milestones, and partner collaborations.</p>
+            </div>
+          </a>
+
+          <a href="#connect" class="social-tile reveal reveal-delay-2" data-social-link="youtube">
+            <div class="social-tile-top">
+              <div class="social-icon-lg"><svg aria-hidden="true"><use href="#icon-youtube" /></svg></div>
+              <span class="social-tile-arrow"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
+            </div>
+            <div>
+              <h3>YouTube</h3>
+              <span class="tile-handle" data-handle="youtube">VALE Design Studio</span>
+              <p>Full villa walkthroughs, build diaries, and twilight design breakdowns.</p>
+            </div>
+          </a>
+
+          <a href="#connect" class="social-tile reveal reveal-delay-3" data-social-link="pinterest">
+            <div class="social-tile-top">
+              <div class="social-icon-lg"><svg aria-hidden="true"><use href="#icon-pinterest" /></svg></div>
+              <span class="social-tile-arrow"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
+            </div>
+            <div>
+              <h3>Pinterest</h3>
+              <span class="tile-handle" data-handle="pinterest">@valegroupkerala</span>
+              <p>Curated material boards: laterite, teak, lighting, courtyards, and plans.</p>
+            </div>
+          </a>
+
+          <a href="#connect" class="social-tile is-whatsapp reveal reveal-delay-4" data-social-link="whatsapp">
+            <div class="social-tile-top">
+              <div class="social-icon-lg moss"><svg aria-hidden="true"><use href="#icon-whatsapp" /></svg></div>
+              <span class="social-tile-arrow"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
+            </div>
+            <div>
+              <h3>WhatsApp</h3>
+              <span class="tile-handle" data-handle="whatsapp">Direct Project Line</span>
+              <p>Start a quick conversation about plot consultations and studio visits.</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Wide Secondary Bar (Facebook + Easy Handle Notice) -->
+        <div class="social-wide-strip reveal">
+          <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+            <a href="#connect" class="icon-circle-btn" data-social-link="facebook" aria-label="Facebook">
+              <svg aria-hidden="true"><use href="#icon-facebook" /></svg>
+            </a>
+            <p>
+              Also on <strong>Facebook</strong> (<span data-handle="facebook">VALE Group Kerala</span>) &mdash; community updates, poster releases, and handover stories.
+            </p>
+          </div>
+          <a href="#connect" class="btn-text-link" data-social-link="facebook">Open Facebook &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONSULTATION CTA PANEL (Poster Closer + AAKRITI Framed Finale) -->
+    <section id="contact" class="monograph-panel" aria-labelledby="ctaTitle">
+      <div class="cta-panel">
+        <div class="reveal">
+          <span class="eyebrow">Start Your Project &nbsp;&middot;&nbsp; Kerala, India</span>
+          <h2 id="ctaTitle" class="display-heading" style="margin-top: 14px;">
+            Let&rsquo;s build a better <em>tomorrow together.</em>
+          </h2>
+          <p class="lead-copy" style="margin-top: 16px;">
+            Whether you are envisioning a contemporary tropical villa, restoring a Kerala heritage home, or planning a landmark development under VALE Group, our studio is ready to listen.
+          </p>
+
+          <div class="cta-contact-row">
+            <div class="contact-item">
+              <span>Location</span>
+              <strong>Kerala, India</strong>
+            </div>
+            <div class="contact-item">
+              <span>Studio Email</span>
+              <a href="mailto:hello@valegroup.in" id="contactEmailLink">hello@valegroup.in</a>
+            </div>
+            <div class="contact-item">
+              <span>Telephone</span>
+              <a href="#contact" id="contactPhoneLink" data-open-consult>+91 &bull;&bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull;&bull;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-media-card reveal reveal-delay-2">
+          <img
+            src="assets/interior-living.jpg"
+            alt="Warm twilight interior lounge designed by VALE Design Studio"
+            loading="lazy"
+          />
+          <button type="button" class="btn-pill btn-light" data-open-consult>
+            <span>Book Consultation</span>
+            <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-left">
+        <a href="#home" class="brand-lockup">
+          <svg class="brand-lockup-svg" style="width: 30px; height: 28px;" aria-hidden="true"><use href="#vale-mark" /></svg>
+          <div class="brand-lockup-text">
+            <span class="brand-lockup-name" style="font-size: 1.05rem;">V&#923;LE</span>
+            <span class="brand-lockup-sub" style="font-size: 0.5rem;">Group &middot; Design Studio</span>
+          </div>
+        </a>
+        <span>&copy; 2026 VALE Group. All rights reserved.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#services">Services</a>
+        <a href="#studies">Studies</a>
+        <a href="#connect">Social Media</a>
+        <button type="button" id="replayIntroBtn">Replay Intro</button>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer social media links">
+        <a href="#connect" class="icon-circle-btn" data-social-link="instagram" aria-label="Instagram"><svg aria-hidden="true"><use href="#icon-instagram" /></svg></a>
+        <a href="#connect" class="icon-circle-btn" data-social-link="linkedin" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#icon-linkedin" /></svg></a>
+        <a href="#connect" class="icon-circle-btn" data-social-link="youtube" aria-label="YouTube"><svg aria-hidden="true"><use href="#icon-youtube" /></svg></a>
+        <a href="#connect" class="icon-circle-btn" data-social-link="pinterest" aria-label="Pinterest"><svg aria-hidden="true"><use href="#icon-pinterest" /></svg></a>
+        <a href="#connect" class="icon-circle-btn" data-social-link="facebook" aria-label="Facebook"><svg aria-hidden="true"><use href="#icon-facebook" /></svg></a>
+        <a href="#connect" class="icon-circle-btn" data-social-link="whatsapp" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#icon-whatsapp" /></svg></a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ========================================================================
+       MODALS: Study Lightbox, Service Scope Detail, Consultation Form
+       ======================================================================== -->
+
+  <!-- Study / Floor Plan Lightbox -->
+  <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close lightbox">
+        <svg width="18" height="18" aria-hidden="true"><use href="#icon-close" /></svg>
+      </button>
+      <div class="lightbox-grid">
+        <div class="lightbox-media">
+          <img id="lightboxImg" src="assets/hero-villa.jpg" alt="" />
+        </div>
+        <div class="lightbox-body">
+          <div>
+            <span id="lightboxBadge" class="eyebrow">Study</span>
+            <h3 id="lightboxTitle">Study Title</h3>
+            <p id="lightboxDesc"></p>
+            <div id="lightboxTags" class="lightbox-tags"></div>
+          </div>
+          <div class="lightbox-nav" id="lightboxNav">
+            <button type="button" class="btn-pill btn-outline" id="lightboxPrev" style="padding: 9px 18px;">&larr; Prev</button>
+            <button type="button" class="btn-pill btn-outline" id="lightboxNext" style="padding: 9px 18px;">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service Scope Detail Modal -->
+  <div id="serviceModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+    <div class="modal-dialog modal-dialog-narrow">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close service details">
+        <svg width="18" height="18" aria-hidden="true"><use href="#icon-close" /></svg>
+      </button>
+      <span id="serviceModalEyebrow" class="eyebrow">Discipline</span>
+      <h3 id="serviceModalTitle" class="display-heading" style="font-size: 2.3rem; margin: 10px 0 12px;"></h3>
+      <p id="serviceModalDesc" class="lead-copy"></p>
+      <div id="serviceModalList" class="featured-details-list" style="margin: 22px 0 26px;"></div>
+      <button type="button" class="btn-pill btn-light" id="serviceModalCta">
+        <span>Inquire About This Service</span>
+        <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Consultation Inquiry Modal -->
+  <div id="consultModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="consultModalTitle">
+    <div class="modal-dialog modal-dialog-narrow">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close consultation form">
+        <svg width="18" height="18" aria-hidden="true"><use href="#icon-close" /></svg>
+      </button>
+
+      <div id="consultFormContainer">
+        <span class="eyebrow">VALE Group &nbsp;&middot;&nbsp; Consultation</span>
+        <h3 id="consultModalTitle" class="display-heading" style="font-size: 2.2rem; margin: 8px 0 8px;">
+          Tell us about <em>your site.</em>
+        </h3>
+        <p style="font-size: 0.86rem; color: var(--text-secondary);">
+          Share a few details below to prepare your initial conversation with VALE Design Studio.
+        </p>
+
+        <form id="consultForm" class="consult-form" novalidate>
+          <div class="form-row-2">
+            <div class="field-group">
+              <label for="cName">Full Name *</label>
+              <input id="cName" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field-group">
+              <label for="cPhone">Phone / WhatsApp *</label>
+              <input id="cPhone" name="phone" type="tel" placeholder="+91 ..." required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field-group">
+              <label for="cService">Primary Discipline</label>
+              <select id="cService" name="service">
+                <option value="Architecture">Architecture</option>
+                <option value="Landscape Design">Landscape Design</option>
+                <option value="Interior Design">Interior Design</option>
+                <option value="Construction">Construction</option>
+                <option value="Development">Development</option>
+                <option value="Complete Turnkey">Complete Turnkey (Design–Build)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="cLocation">Site Location</label>
+              <input id="cLocation" name="location" type="text" placeholder="City / District, Kerala" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="cMessage">Project Brief</label>
+            <textarea id="cMessage" name="message" rows="3" placeholder="Residence, heritage renovation, landscape courtyard, or commercial development..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-pill btn-light" style="align-self: flex-start; margin-top: 6px;">
+            <span>Prepare Inquiry</span>
+            <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+          </button>
+        </form>
+      </div>
+
+      <div id="consultSuccess" class="form-success-state" hidden>
+        <div class="form-success-icon">
+          <svg width="26" height="26" aria-hidden="true"><use href="#icon-check" /></svg>
+        </div>
+        <h4 class="display-heading" style="font-size: 2rem;">Inquiry Prepared</h4>
+        <p id="consultSuccessCopy" class="lead-copy" style="font-size: 0.88rem;"></p>
+        <button type="button" class="btn-pill btn-outline" data-close-modal>
+          <span>Return to VALE</span>
+          <span class="btn-circle"><svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow-right" /></svg></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Refined Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
