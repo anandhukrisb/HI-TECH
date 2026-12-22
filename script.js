@@ -209,24 +209,13 @@
     document.body.classList.remove('hero-ready');
     preloader.classList.remove('is-done');
 
-    // Restart SVG stroke animations cleanly when replayed
-    const mark = preloader.querySelector('.preloader-mark');
-    if (mark) {
-      mark.querySelectorAll('.draw-line').forEach((el) => {
-        el.style.animation = 'none';
-        // Force reflow
-        void el.getBoundingClientRect();
-        el.style.animation = '';
-      });
+    // Restart logo reveal animation cleanly when replayed
+    const logoImg = preloader.querySelector('.preloader-logo-img');
+    if (logoImg) {
+      logoImg.style.animation = 'none';
+      void logoImg.getBoundingClientRect();
+      logoImg.style.animation = '';
     }
-    const title = preloader.querySelector('.preloader-title');
-    const sub = preloader.querySelector('.preloader-subtitle');
-    [title, sub].forEach((el) => {
-      if (!el) return;
-      el.style.animation = 'none';
-      void el.getBoundingClientRect();
-      el.style.animation = '';
-    });
 
     const start = performance.now();
     function tick(now) {

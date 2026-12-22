@@ -25,25 +25,6 @@
   <!-- Shared SVG Icon Sprite -->
   <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
     <defs>
-      <!-- Authentic VALE Architectural Line Mark (from client posters) -->
-      <symbol id="vale-mark" viewBox="0 0 120 96">
-        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
-          <!-- Baseline ground line -->
-          <line x1="12" y1="84" x2="108" y2="84" stroke="currentColor" />
-          <!-- Left tall vertical datum -->
-          <line x1="25" y1="84" x2="25" y2="12" stroke="currentColor" />
-          <!-- Main gabled house silhouette -->
-          <polyline points="35,84 35,34 65,18 65,84" stroke="currentColor" />
-          <!-- Brass door frame (signature poster accent) -->
-          <polyline points="43,84 43,54 57,54 57,84" stroke="#c8a86b" />
-          <!-- Lower adjacent block -->
-          <polyline points="65,48 82,48 82,84" stroke="currentColor" />
-          <!-- Olive-moss tree (signature poster accent) -->
-          <line x1="96" y1="84" x2="96" y2="66" stroke="currentColor" />
-          <circle cx="96" cy="57" r="9" stroke="#8ea64d" />
-        </g>
-      </symbol>
-
       <!-- Navigation / UI Icons -->
       <symbol id="icon-arrow-right" viewBox="0 0 24 24">
         <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
@@ -121,22 +102,12 @@
     <div class="preloader-frame" aria-hidden="true"></div>
 
     <div class="preloader-inner">
-      <svg class="preloader-mark" viewBox="0 0 120 96" aria-hidden="true">
-        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
-          <line class="draw-line" x1="12" y1="84" x2="108" y2="84" stroke="#f2ede3" />
-          <line class="draw-line draw-delay-1" x1="25" y1="84" x2="25" y2="12" stroke="#f2ede3" />
-          <polyline class="draw-line draw-delay-2" points="35,84 35,34 65,18 65,84" stroke="#f2ede3" />
-          <polyline class="draw-line draw-delay-3" points="43,84 43,54 57,54 57,84" stroke="#c8a86b" />
-          <polyline class="draw-line draw-delay-4" points="65,48 82,48 82,84" stroke="#f2ede3" />
-          <line class="draw-line draw-delay-4" x1="96" y1="84" x2="96" y2="66" stroke="#f2ede3" />
-          <circle class="draw-line draw-delay-5" cx="96" cy="57" r="9" stroke="#8ea64d" />
-        </g>
-      </svg>
-
-      <div class="preloader-title-clip">
-        <h2 class="preloader-title">VALE GROUP</h2>
-      </div>
-      <div class="preloader-subtitle">VALE Design Studio · Kerala</div>
+      <!-- Exact uploaded trademarked logo (background removed) -->
+      <img
+        src="assets/vale-logo-full-light.png"
+        alt="VALE Design Studio (VALE Group) — Design, Build, Landscape"
+        class="preloader-logo-img"
+      />
 
       <div class="preloader-progress-wrap">
         <div class="preloader-progress-meta">
@@ -155,10 +126,10 @@
   <!-- Sticky Floating Glass Header (appears after scrolling past hero top) -->
   <div id="stickyHeader" class="site-header-sticky" aria-label="Sticky Navigation">
     <a href="#home" class="brand-lockup" aria-label="VALE Group Home">
-      <svg class="brand-lockup-svg" aria-hidden="true"><use href="#vale-mark" /></svg>
+      <img src="assets/vale-mark-light.png" class="brand-lockup-img" alt="" />
       <div class="brand-lockup-text">
-        <span class="brand-lockup-name">V&#923;LE</span>
-        <span class="brand-lockup-sub">Group</span>
+        <img src="assets/vale-title-row-light.png" class="brand-title-row-img" alt="VALE Design Studio" />
+        <span class="brand-lockup-sub">(VALE GROUP)</span>
       </div>
     </a>
 
@@ -224,10 +195,18 @@
         />
         <div class="hero-sky-veil"></div>
 
-        <!-- Plane 2: Monumental wordmark BEHIND the cantilevered concrete roof -->
+        <!-- Plane 2: Monumental exact original V Λ L E logo pixels BEHIND the cantilevered concrete roof -->
         <div class="hero-wordmark-layer" id="heroWordmark">
-          <div class="hero-giant-sub">Group &nbsp;&middot;&nbsp; Design Studio</div>
-          <h1 class="hero-giant-title">VALE</h1>
+          <div class="hero-giant-sub"><span>Design Studio</span> &nbsp;&middot;&nbsp; <span>(VALE Group)</span></div>
+          <h1 class="hero-giant-title-wrap">
+            <span class="sr-only">VALE Design Studio — VALE Group</span>
+            <img
+              src="assets/vale-wordmark-light.png"
+              alt=""
+              class="hero-giant-img"
+              loading="eager"
+            />
+          </h1>
         </div>
 
         <!-- Plane 3: Razor-sharp sky cutout so the villa roof rises IN FRONT of the letters -->
@@ -243,11 +222,11 @@
 
       <!-- Top Header inside Hero Frame -->
       <header class="site-header">
-        <a href="#home" class="brand-lockup" aria-label="VALE Group — VALE Design Studio">
-          <svg class="brand-lockup-svg" aria-hidden="true"><use href="#vale-mark" /></svg>
+        <a href="#home" class="brand-lockup" aria-label="VALE Design Studio — VALE Group">
+          <img src="assets/vale-mark-light.png" class="brand-lockup-img" alt="" />
           <div class="brand-lockup-text">
-            <span class="brand-lockup-name">V&#923;LE</span>
-            <span class="brand-lockup-sub">Group · Design Studio</span>
+            <img src="assets/vale-title-row-light.png" class="brand-title-row-img" alt="VALE Design Studio" />
+            <span class="brand-lockup-sub">(VALE GROUP)</span>
           </div>
         </a>
 
@@ -896,12 +875,12 @@
     <!-- Footer -->
     <footer class="site-footer">
       <div class="footer-left">
-        <a href="#home" class="brand-lockup">
-          <svg class="brand-lockup-svg" style="width: 30px; height: 28px;" aria-hidden="true"><use href="#vale-mark" /></svg>
-          <div class="brand-lockup-text">
-            <span class="brand-lockup-name" style="font-size: 1.05rem;">V&#923;LE</span>
-            <span class="brand-lockup-sub" style="font-size: 0.5rem;">Group &middot; Design Studio</span>
-          </div>
+        <a href="#home" class="footer-logo-link" aria-label="VALE Design Studio — VALE Group">
+          <img
+            src="assets/vale-logo-full-light.png"
+            alt="VALE Design Studio (VALE Group) — Design, Build, Landscape"
+            class="footer-logo-img"
+          />
         </a>
         <span>&copy; 2026 VALE Group. All rights reserved.</span>
       </div>
