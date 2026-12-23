@@ -15,16 +15,16 @@
    * ------------------------------------------------------------------------
    */
   const SITE_CONFIG = {
-    email: 'hello@valegroup.in',
-    phoneDisplay: '+91 ••••• •••••',
-    phoneHref: '', // e.g., 'tel:+9198XXXXXXXX'
+    email: 'valedesignstudio.india@gmail.com',
+    phoneDisplay: '+91 70340 40623',
+    phoneHref: 'tel:+917034040623',
     socials: {
       instagram: { label: 'Instagram', handle: '@valedesignstudio', url: '' }, // e.g., 'https://instagram.com/valedesignstudio'
       linkedin:  { label: 'LinkedIn',  handle: 'VALE Group',        url: '' }, // e.g., 'https://linkedin.com/company/vale-group'
       youtube:   { label: 'YouTube',   handle: 'VALE Design Studio', url: '' }, // e.g., 'https://youtube.com/@valedesignstudio'
       pinterest: { label: 'Pinterest', handle: '@valegroupkerala',  url: '' }, // e.g., 'https://pinterest.com/valegroupkerala'
       facebook:  { label: 'Facebook',  handle: 'VALE Group Kerala', url: '' }, // e.g., 'https://facebook.com/valegroupkerala'
-      whatsapp:  { label: 'WhatsApp',  handle: 'Direct Project Line', url: '' }, // e.g., 'https://wa.me/9198XXXXXXXX'
+      whatsapp:  { label: 'WhatsApp',  handle: '+91 70340 40623',   url: 'https://wa.me/917034040623' },
     },
   };
 
@@ -64,6 +64,52 @@
       img: 'assets/development-pavilion.jpg',
       desc: 'A mixed-use commercial and boutique development study led by VALE Group. Vertical warm timber privacy louvers filter sun and street views while planted balcony terraces bring tropical stillness into an urban silhouette.',
       tags: ['Commercial Concept', 'Vertical Louvers', 'Planted Terraces', 'VALE Group'],
+    },
+  ];
+
+  /* Client Works Data (3D Concept Placeholder -> Final Built Output) */
+  const CLIENT_WORKS = [
+    {
+      title: 'Cantilevered Two-Story Residence',
+      category: 'Work 01 · Final Output',
+      img: 'assets/works/work-01.jpg',
+      desc: 'Two-story contemporary residence featuring deep flat roof slabs, exposed brick texture panels, expansive sit-out glazing, and rooftop terrace railings. (3D design view placeholder ready to pair.)',
+      tags: ['Final Output', 'Two-Story', 'Brick & Plaster', '3D Pending'],
+    },
+    {
+      title: 'Brick & Charcoal Porch Home',
+      category: 'Work 02 · Final Output',
+      img: 'assets/works/work-02.jpg',
+      desc: 'Single-story modern residence highlighted by a crisp dark grey portal frame, textured clay-brick facade, and welcoming sit-out verandah. (3D design view placeholder ready to pair.)',
+      tags: ['Final Output', 'Single-Story', 'Portal Frame', '3D Pending'],
+    },
+    {
+      title: 'Brick-Clad Corner Elevation',
+      category: 'Work 03 · Final Output',
+      img: 'assets/works/work-03.jpg',
+      desc: 'Side-perspective elevation highlighting warm brickwork wrapping the main living volume, cantilevered sunshades, and louvered timber windows. (3D design view placeholder ready to pair.)',
+      tags: ['Final Output', 'Corner Elevation', 'Timber Louvers', '3D Pending'],
+    },
+    {
+      title: 'Minimalist Charcoal & White Home',
+      category: 'Work 04 · Final Output',
+      img: 'assets/works/work-04.jpg',
+      desc: 'Clean geometric single-level residence balancing crisp white plaster, dark charcoal tiled accent bays, horizontal chajjas, and rooftop parapet railing. (3D design view placeholder ready to pair.)',
+      tags: ['Final Output', 'Minimalist', 'Clean Lines', '3D Pending'],
+    },
+    {
+      title: 'Upper Terrace Courtyard Villa',
+      category: 'Work 05 · Final Output',
+      img: 'assets/works/work-05.jpg',
+      desc: 'Two-story contemporary home combining textured grey cladding, brick-lined ground window bays, and an open upper terrace framed in slim steel railings. (3D design view placeholder ready to pair.)',
+      tags: ['Final Output', 'Upper Terrace', 'Contemporary', '3D Pending'],
+    },
+    {
+      title: 'Kerala Clay-Tile & Warm Light Home',
+      category: 'Work 06 · Final Output',
+      img: 'assets/works/work-06.jpg',
+      desc: 'Two-story Kerala vernacular-modern home featuring pitched terracotta tile roofs, teak joinery, warm architectural uplighting, and a circular moon-gate feature wall. (3D design view placeholder ready to pair.)',
+      tags: ['Final Output', 'Kerala Vernacular', 'Clay Tile Roof', '3D Pending'],
     },
   ];
 
@@ -293,7 +339,7 @@
         stickyHeader.classList.toggle('is-visible', y > threshold);
       }
       // Active section link highlight in sticky nav
-      const sections = ['philosophy', 'services', 'studies', 'plans', 'connect'];
+      const sections = ['philosophy', 'services', 'studies', 'works', 'plans', 'connect'];
       let current = '';
       for (const id of sections) {
         const sec = document.getElementById(id);
@@ -304,12 +350,16 @@
           a.classList.toggle('is-active', a.getAttribute('href') === `#${current}`);
         });
       }
-      // Subtle 3-plane parallax inside Hero (wordmark drifts slower behind roof!)
-      if (!prefersReducedMotion && heroPanel && y < heroPanel.offsetHeight * 1.15) {
+      // Subtle 3-plane parallax inside Hero on desktop/tablet (skip on narrow mobile for clean framing)
+      if (!prefersReducedMotion && window.innerWidth > 720 && heroPanel && y < heroPanel.offsetHeight * 1.15) {
         const p = y / heroPanel.offsetHeight;
         if (heroWordmark) heroWordmark.style.transform = `translate3d(0, ${p * 86}px, 0)`;
-        if (heroBgPhoto) heroBgPhoto.style.transform = `scale(1.02) translate3d(0, ${p * 26}px, 0)`;
-        if (heroFgCutout) heroFgCutout.style.transform = `scale(1.02) translate3d(0, ${p * 18}px, 0)`;
+        if (heroBgPhoto) heroBgPhoto.style.transform = `scale(1.02) translate3d(0, calc(4.5% + ${p * 20}px), 0)`;
+        if (heroFgCutout) heroFgCutout.style.transform = `scale(1.02) translate3d(0, calc(4.5% + ${p * 20}px), 0)`;
+      } else if (window.innerWidth <= 720) {
+        if (heroWordmark) heroWordmark.style.transform = '';
+        if (heroBgPhoto) heroBgPhoto.style.transform = '';
+        if (heroFgCutout) heroFgCutout.style.transform = '';
       }
       scrollTicking = false;
     });
@@ -417,10 +467,12 @@
   const lightboxTags = $('#lightboxTags');
   const lightboxNav = $('#lightboxNav');
   let activeStudyIndex = 0;
+  let activeLightboxList = STUDIES;
 
-  function renderStudy(index) {
-    activeStudyIndex = (index + STUDIES.length) % STUDIES.length;
-    const item = STUDIES[activeStudyIndex];
+  function renderStudy(index, list = activeLightboxList) {
+    activeLightboxList = list;
+    activeStudyIndex = (index + list.length) % list.length;
+    const item = list[activeStudyIndex];
     if (lightboxImg) {
       lightboxImg.src = item.img;
       lightboxImg.alt = item.title;
@@ -436,10 +488,40 @@
 
   $$('.study-card').forEach((card) => {
     card.addEventListener('click', () => {
-      renderStudy(Number(card.dataset.studyIndex || 0));
+      renderStudy(Number(card.dataset.studyIndex || 0), STUDIES);
       openModal(lightboxModal);
     });
   });
+
+  /* Client Works Mode Toggle & Lightbox */
+  const worksGrid = $('#worksGrid');
+  $$('[data-works-mode]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const mode = btn.dataset.worksMode;
+      $$('[data-works-mode]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      if (worksGrid) worksGrid.classList.toggle('is-output-only', mode === 'final');
+    });
+  });
+
+  $$('[data-open-work]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      renderStudy(Number(btn.dataset.openWork || 0), CLIENT_WORKS);
+      openModal(lightboxModal);
+    });
+  });
+  $$('.work-slot-final').forEach((slot) => {
+    slot.style.cursor = 'pointer';
+    slot.addEventListener('click', () => {
+      const card = slot.closest('.work-pair-card');
+      renderStudy(Number(card?.dataset.workIndex || 0), CLIENT_WORKS);
+      openModal(lightboxModal);
+    });
+  });
+
   const lightboxPrev = $('#lightboxPrev');
   const lightboxNext = $('#lightboxNext');
   if (lightboxPrev) lightboxPrev.addEventListener('click', () => renderStudy(activeStudyIndex - 1));
